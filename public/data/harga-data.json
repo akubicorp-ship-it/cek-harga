@@ -1,1 +1,659 @@
-[]
+[
+  {
+    "name": "Tropical Minyak Goreng 1000 ml",
+    "price": 20000,
+    "pricePerUnit": 20000,
+    "retailer": "LotteMart",
+    "link": "https://www.hemat.id/harga/tropical.minyak-goreng.00037713-1000-ml/#1151652",
+    "category": "minyak-goreng",
+    "scrapedAt": "2026-12-15T09:47:55.184Z"
+  },
+  {
+    "name": "Sunco Minyak Goreng 2000 ml",
+    "price": 36500,
+    "pricePerUnit": 18250,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/harga/sunco.minyak-goreng.00036022-2000-ml/#1152664",
+    "category": "minyak-goreng",
+    "scrapedAt": "2026-12-15T09:47:55.184Z"
+  },
+  {
+    "name": "Sunco Minyak Goreng 2000 ml",
+    "price": 37900,
+    "pricePerUnit": 18950,
+    "retailer": "LotteMart",
+    "link": "https://www.hemat.id/harga/sunco.minyak-goreng.00036022-2000-ml/#1149787",
+    "category": "minyak-goreng",
+    "scrapedAt": "2026-12-15T09:47:55.184Z"
+  },
+  {
+    "name": "Sunco Minyak Goreng 2000 ml",
+    "price": 37900,
+    "pricePerUnit": 18950,
+    "retailer": "LotteMart",
+    "link": "https://www.hemat.id/harga/sunco.minyak-goreng.00036022-2000-ml/#1149787",
+    "category": "minyak-goreng",
+    "scrapedAt": "2026-12-15T09:47:55.184Z"
+  },
+  {
+    "name": "Sunco Minyak Goreng 2000 ml",
+    "price": 37900,
+    "pricePerUnit": 18950,
+    "retailer": "LotteMart",
+    "link": "https://www.hemat.id/harga/sunco.minyak-goreng.00036022-2000-ml/#1149787",
+    "category": "minyak-goreng",
+    "scrapedAt": "2026-12-15T09:47:55.184Z"
+  },
+  {
+    "name": "Sunco Minyak Goreng 2000 ml",
+    "price": 37900,
+    "pricePerUnit": 18950,
+    "retailer": "LotteMart",
+    "link": "https://www.hemat.id/harga/sunco.minyak-goreng.00036022-2000-ml/#1149787",
+    "category": "minyak-goreng",
+    "scrapedAt": "2026-12-15T09:47:55.184Z"
+  },
+  {
+    "name": "Sania Minyak Goreng 2000 ml",
+    "price": 30900,
+    "pricePerUnit": 15450,
+    "retailer": "Hypermart",
+    "link": "https://www.hemat.id/harga/sania.minyak-goreng.00032969-2000-ml/#1151867",
+    "category": "minyak-goreng",
+    "scrapedAt": "2026-12-15T09:47:55.184Z"
+  },
+  {
+    "name": "Rose Brand Minyak Goreng 2000 ml",
+    "price": 7500,
+    "pricePerUnit": 3750,
+    "retailer": "Alfamidi",
+    "link": "https://www.hemat.id/harga/rose-brand.minyak-goreng.00032203-2000-ml/#1145876",
+    "category": "minyak-goreng",
+    "scrapedAt": "2026-12-15T09:47:55.184Z"
+  },
+  {
+    "name": "365 Minyak Goreng 2000 ml",
+    "price": 39900,
+    "pricePerUnit": 19950,
+    "retailer": "Superindo",
+    "link": "https://www.hemat.id/harga/365.minyak-goreng.00003905-2000-ml/#1150268",
+    "category": "minyak-goreng",
+    "scrapedAt": "2026-12-15T09:47:55.184Z"
+  },
+  {
+    "name": "Alfamidi Minyak Goreng 2000 ml",
+    "price": 40200,
+    "pricePerUnit": 20100,
+    "retailer": "Alfamidi",
+    "link": "https://www.hemat.id/harga/alfamidi.minyak-goreng.00076198-2000-ml/#1152691",
+    "category": "minyak-goreng",
+    "scrapedAt": "2026-12-15T09:47:55.184Z"
+  },
+  {
+    "name": "Indomie Mi Goreng Jumbo Spesial 129 gr  x 3 pcs",
+    "price": 11000,
+    "pricePerUnit": 2075,
+    "retailer": "Indomaret",
+    "link": "https://www.hemat.id/harga/indomie.mi-goreng-jumbo.00018487-spesial-129-gr/#1151183",
+    "category": "mie",
+    "scrapedAt": "2026-12-15T09:48:45.912Z"
+  },
+  {
+    "name": "Sedaap Mie Goreng Original 90 gr X 5 pcs",
+    "price": 12500,
+    "pricePerUnit": 2028,
+    "retailer": "Hypermart",
+    "link": "https://www.hemat.id/harga/sedaap.mie-goreng.00084415-original-90-gr-5-pcs/#1149367",
+    "category": "mie",
+    "scrapedAt": "2026-12-15T09:48:45.912Z"
+  },
+  {
+    "name": "Mie Cap Ayam 2 Telor Mi Kering Mi Telor Lebar Keriting, Mi Telor, Mi Telor Luxuries, Lebar, Besar, Kecil, Kuning, Merah, Daging & Telur, Ayam 200 gr  x 2 pcs",
+    "price": 9900,
+    "pricePerUnit": 1807,
+    "retailer": "Hypermart",
+    "link": "https://www.hemat.id/harga/mie-cap-ayam-2-telor.mi-kering.00084473-mi-telor-lebar-keriting-200-gr/#1152100",
+    "category": "mie",
+    "scrapedAt": "2026-12-15T09:48:45.912Z"
+  },
+  {
+    "name": "Sukses's Mie Goreng Isi 2 Ayam Geprek, Ayam Kremees, Ayam Kecap 126 gr  x 3 pcs",
+    "price": 11600,
+    "pricePerUnit": 2240,
+    "retailer": "Indomaret",
+    "link": "https://www.hemat.id/harga/suksess.mie-goreng-isi-2.00067516-ayam-geprek-126-gr/#1151165",
+    "category": "mie",
+    "scrapedAt": "2026-12-15T09:48:45.912Z"
+  },
+  {
+    "name": "Giv Body Wash Rose Water & Argan Oil, Saffron & Niacinamide, Mulberry & Collagen, Pearl & Sakura, Bengkoang & Yoghurt, Hijab Tin & Zaitun, Hijab Oud & Glutacinamide, Passion Flowers & Sweet Berry, White Flowers and Vanilla, Damask Rose & Cherry Blossom, Goat's Milk & Almond Oil, Fresh White Lemon & Jojoba Oil 400 ml",
+    "price": 14900,
+    "pricePerUnit": 2719,
+    "retailer": "Indomaret",
+    "link": "https://www.hemat.id/harga/giv.body-wash.00015741-rose-water-and-argan-oil-400-ml/#1151079",
+    "category": "mie",
+    "scrapedAt": "2026-12-15T09:48:45.912Z"
+  },
+  {
+    "name": "Bihunku Bihun Instan Ayam Bawang, Baso Sapi, Soto Spesial 55 gr  x 2 pcs",
+    "price": 5700,
+    "pricePerUnit": 3783,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/harga/bihunku.bihun-instan.00084529-ayam-bawang-55-gr/#1146418",
+    "category": "mie",
+    "scrapedAt": "2026-12-15T09:48:45.912Z"
+  },
+  {
+    "name": "Indomie Pop Mie Instan 71 gr  x 2 pcs",
+    "price": 8800,
+    "pricePerUnit": 4524,
+    "retailer": "Hari Hari",
+    "link": "https://www.hemat.id/katalog/indomie-pop-mie.mie/#1145541",
+    "category": "mie",
+    "scrapedAt": "2026-12-15T09:48:45.912Z"
+  },
+  {
+    "name": "Indomaret Instant Cup Noodle Ayam Pedas, Mie Goreng Pedas, ala Indonesia 88 gr",
+    "price": 6500,
+    "pricePerUnit": 5392,
+    "retailer": "Indomaret",
+    "link": "https://www.hemat.id/katalog/indomaret.mie/#1151067",
+    "category": "mie",
+    "scrapedAt": "2026-12-15T09:48:45.912Z"
+  },
+  {
+    "name": "Promina Mi Batita Ayam Kampung 75 gr",
+    "price": 10500,
+    "pricePerUnit": 10220,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/katalog/promina.mie/#1146738",
+    "category": "mie",
+    "scrapedAt": "2026-12-15T09:48:45.912Z"
+  },
+  {
+    "name": "Alami Noodle For Kids Chicken Dry Ramen, Miso Soup Ramen 64 gr",
+    "price": 11500,
+    "pricePerUnit": 13117,
+    "retailer": "Yogya",
+    "link": "https://www.hemat.id/katalog/alami.mie/#1149907",
+    "category": "mie",
+    "scrapedAt": "2026-12-15T09:48:45.912Z"
+  },
+  {
+    "name": "Lifebuoy Body Wash Mild Care, Lemon Fresh 825 ml  x 2 pouch",
+    "price": 54900,
+    "pricePerUnit": 3327,
+    "retailer": "LotteMart",
+    "link": "https://www.hemat.id/harga/lifebuoy.body-wash.00022067-mild-care-825-ml/#1149825",
+    "category": "sabun-mandi-cair",
+    "scrapedAt": "2026-12-15T09:49:20.668Z"
+  },
+  {
+    "name": "Biore Body Foam Bright 750 ml",
+    "price": 30900,
+    "pricePerUnit": 4120,
+    "retailer": "Hypermart",
+    "link": "https://www.hemat.id/harga/biore.body-foam-bright.00079870-white-scrub-750-ml/#1151876",
+    "category": "sabun-mandi-cair",
+    "scrapedAt": "2026-12-15T09:49:20.668Z"
+  },
+  {
+    "name": "Sunco Minyak Goreng 2000 ml",
+    "price": 36500,
+    "pricePerUnit": 1825,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/harga/sunco.minyak-goreng.00036022-2000-ml/#1152664",
+    "category": "sabun-mandi-cair",
+    "scrapedAt": "2026-12-15T09:49:20.668Z"
+  },
+  {
+    "name": "Sunco Minyak Goreng 2000 ml",
+    "price": 36500,
+    "pricePerUnit": 1825,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/harga/sunco.minyak-goreng.00036022-2000-ml/#1152664",
+    "category": "sabun-mandi-cair",
+    "scrapedAt": "2026-12-15T09:49:20.668Z"
+  },
+  {
+    "name": "Lovemy Gel Body Wash Lavender, Peach, Strawberry 900 ml  x 4 pouch",
+    "price": 100000,
+    "pricePerUnit": 2778,
+    "retailer": "Watsons",
+    "link": "https://www.hemat.id/katalog/lovemy.sabun-mandi-cair/#1144490",
+    "category": "sabun-mandi-cair",
+    "scrapedAt": "2026-12-15T09:49:20.668Z"
+  },
+  {
+    "name": "Giv Body Wash Passion Flowers & Sweet Berry 825 ml",
+    "price": 24900,
+    "pricePerUnit": 3018,
+    "retailer": "Yogya",
+    "link": "https://www.hemat.id/harga/giv.body-wash.00015741-passion-flowers-and-sweet-berry-825-ml/#1150103",
+    "category": "sabun-mandi-cair",
+    "scrapedAt": "2026-12-15T09:49:20.668Z"
+  },
+  {
+    "name": "Nuvo Body Wash Total Protect, Mild Protect, Fresh Protect 800 ml",
+    "price": 24500,
+    "pricePerUnit": 3063,
+    "retailer": "Yogya",
+    "link": "https://www.hemat.id/harga/nuvo.body-wash.00027744-total-protect-800-ml/#1150102",
+    "category": "sabun-mandi-cair",
+    "scrapedAt": "2026-12-15T09:49:20.668Z"
+  },
+  {
+    "name": "Alfamart Antibacterial Sabun Mandi Cair Clean & Care Hijau, Fresh & Protect Biru 400 ml",
+    "price": 12900,
+    "pricePerUnit": 3225,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/katalog/alfamart.sabun-mandi-cair/#1146326",
+    "category": "sabun-mandi-cair",
+    "scrapedAt": "2026-12-15T09:49:20.668Z"
+  },
+  {
+    "name": "Guardian Shower Cream All Variants 1000 ml  x 3 botol",
+    "price": 100000,
+    "pricePerUnit": 3333,
+    "retailer": "Guardian",
+    "link": "https://www.hemat.id/katalog/guardian.sabun-mandi-cair/#1142408",
+    "category": "sabun-mandi-cair",
+    "scrapedAt": "2026-12-15T09:49:20.668Z"
+  },
+  {
+    "name": "Medicare Moisturizing Antibacterial Bodywash Gentle Care, Deep Clean 400 ml",
+    "price": 13900,
+    "pricePerUnit": 3475,
+    "retailer": "Hypermart",
+    "link": "https://www.hemat.id/katalog/medicare.sabun-mandi-cair/#1149370",
+    "category": "sabun-mandi-cair",
+    "scrapedAt": "2026-12-15T09:49:20.668Z"
+  },
+  {
+    "name": "Emeron Shampoo Nutritive BT21 Anti Ketombe, Anti Hair Fall 340 ml",
+    "price": 25900,
+    "pricePerUnit": 8379,
+    "retailer": "Hypermart",
+    "link": "https://www.hemat.id/katalog/emeron.shampoo/#1149381",
+    "category": "shampoo",
+    "scrapedAt": "2026-12-15T09:49:23.038Z"
+  },
+  {
+    "name": "Pantene Shampoo Total Damage Care, Biru Marine Mint, Total 10, Hijau, Biru, Total Protect, Lime, Rose, Lemon, Orange, Mint + Yuzu, Advance Strength, Smooth & Soft Care, Kuning Citrus Lemon, Merah Rose Bouquet, Ungu Floral Lavender, Batik Care, Cocoa Radiant 400 ml",
+    "price": 30500,
+    "pricePerUnit": 8388,
+    "retailer": "Alfamidi",
+    "link": "https://www.hemat.id/harga/pantene.shampoo.00065540-total-damage-care-400-ml/#1145847",
+    "category": "shampoo",
+    "scrapedAt": "2026-12-15T09:49:23.038Z"
+  },
+  {
+    "name": "Zinc Shampoo Refreshing Cool, Lemon, Hairfall Treatment 340 ml",
+    "price": 34900,
+    "pricePerUnit": 11291,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/harga/zinc.shampoo.00040282-refreshing-cool-340-ml/#1151259",
+    "category": "shampoo",
+    "scrapedAt": "2026-12-15T09:49:23.038Z"
+  },
+  {
+    "name": "Serasoft Shampoo Hairfall Treatment 340 ml",
+    "price": 36500,
+    "pricePerUnit": 11809,
+    "retailer": "Indomaret",
+    "link": "https://www.hemat.id/harga/serasoft.shampoo.00066705-hairfall-treatment-340-ml/#1151046",
+    "category": "shampoo",
+    "scrapedAt": "2026-12-15T09:49:23.038Z"
+  },
+  {
+    "name": "Sunsilk Super Shampoo Bye Bye Rambut Rontok 160 ml",
+    "price": 18850,
+    "pricePerUnit": 12959,
+    "retailer": "TIP TOP",
+    "link": "https://www.hemat.id/harga/sunsilk.super-shampoo.00085171-bye-bye-rambut-rontok-160-ml/#1147106",
+    "category": "shampoo",
+    "scrapedAt": "2026-12-15T09:49:23.038Z"
+  },
+  {
+    "name": "Makarizo Shampoo Aloe & Melon 170 ml",
+    "price": 26000,
+    "pricePerUnit": 16824,
+    "retailer": "Guardian",
+    "link": "https://www.hemat.id/harga/makarizo.shampoo.00066457-aloe-and-melon-170-ml/#1142810",
+    "category": "shampoo",
+    "scrapedAt": "2026-12-15T09:49:23.038Z"
+  },
+  {
+    "name": "Head & Shoulders Shampoo Cool Menthol, Lemon Fresh 300 ml",
+    "price": 46900,
+    "pricePerUnit": 17197,
+    "retailer": "Hypermart",
+    "link": "https://www.hemat.id/harga/head-shoulders.shampoo.00016958-cool-menthol-300-ml/#1151879",
+    "category": "shampoo",
+    "scrapedAt": "2026-12-15T09:49:23.038Z"
+  },
+  {
+    "name": "Cbd Keratin Pro Daily Shampoo 250 ml",
+    "price": 39900,
+    "pricePerUnit": 17556,
+    "retailer": "Alfamidi",
+    "link": "https://www.hemat.id/katalog/cbd.shampoo/#1145927",
+    "category": "shampoo",
+    "scrapedAt": "2026-12-15T09:49:23.038Z"
+  },
+  {
+    "name": "Tresemme Shampoo Scalp Care, Keratin Smooth, Deep Cleanse & Protect, Hair Fall Control, Total Salon Repair 170 ml",
+    "price": 28900,
+    "pricePerUnit": 18700,
+    "retailer": "Indomaret",
+    "link": "https://www.hemat.id/harga/tresemme.shampoo.00037635-scalp-care-170-ml/#1151047",
+    "category": "shampoo",
+    "scrapedAt": "2026-12-15T09:49:23.038Z"
+  },
+  {
+    "name": "Loreal Shampoo Fall Resist 3X, Fall Resist 3x, Total Repair 5 280 ml",
+    "price": 65000,
+    "pricePerUnit": 25536,
+    "retailer": "Watsons",
+    "link": "https://www.hemat.id/harga/loreal.shampoo.00022698-fall-resist-3-x-280-ml/#1142334",
+    "category": "shampoo",
+    "scrapedAt": "2026-12-15T09:49:23.038Z"
+  },
+  {
+    "name": "Pepsodent Pasta Gigi Complete 8 Actions Multi Protection, Herbal 150 gr",
+    "price": 10000,
+    "pricePerUnit": 2667,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/harga/pepsodent.pasta-gigi-complete-8-actions.00084873-multi-protection-150-gr/#1146263",
+    "category": "pasta-gigi",
+    "scrapedAt": "2026-12-15T09:49:25.787Z"
+  },
+  {
+    "name": "Formula Pasta Gigi Strong Protection 160 gr X 2 pcs",
+    "price": 17900,
+    "pricePerUnit": 2238,
+    "retailer": "Yogya",
+    "link": "https://www.hemat.id/harga/formula.pasta-gigi.00014339-strong-protection-160-gr-2-pcs/#1150114",
+    "category": "pasta-gigi",
+    "scrapedAt": "2026-12-15T09:49:25.787Z"
+  },
+  {
+    "name": "Ciptadent Pasta Gigi Maxi 12 Plus Cool Mint, Fresh Mint 190 gr",
+    "price": 10900,
+    "pricePerUnit": 2295,
+    "retailer": "Indomaret",
+    "link": "https://www.hemat.id/harga/ciptadent.pasta-gigi-maxi-12-plus.00086590-cool-mint-190-gr/#1151057",
+    "category": "pasta-gigi",
+    "scrapedAt": "2026-12-15T09:49:25.787Z"
+  },
+  {
+    "name": "Systema Toothpaste Menthol Breeze, Spring Fresh 190 gr",
+    "price": 12500,
+    "pricePerUnit": 2632,
+    "retailer": "Alfamidi",
+    "link": "https://www.hemat.id/harga/systema.toothpaste.00036627-menthol-breeze-190-gr/#1145841",
+    "category": "pasta-gigi",
+    "scrapedAt": "2026-12-15T09:49:25.787Z"
+  },
+  {
+    "name": "Close Up Pasta Gigi Fresh Multivitamin 160 gr",
+    "price": 15000,
+    "pricePerUnit": 3750,
+    "retailer": "Indomaret",
+    "link": "https://www.hemat.id/harga/close-up.pasta-gigi.00010374-fresh-multivitamin-160-gr/#1150986",
+    "category": "pasta-gigi",
+    "scrapedAt": "2026-12-15T09:49:25.787Z"
+  },
+  {
+    "name": "Darlie Toothpaste Double Action Mint 225 gr",
+    "price": 29900,
+    "pricePerUnit": 5316,
+    "retailer": "LotteMart",
+    "link": "https://www.hemat.id/harga/darlie.toothpaste.00011518-double-action-mint-225-gr/#1149823",
+    "category": "pasta-gigi",
+    "scrapedAt": "2026-12-15T09:49:25.787Z"
+  },
+  {
+    "name": "Sensodyne Pasta Gigi Fresh Mint 100 gr",
+    "price": 24900,
+    "pricePerUnit": 9960,
+    "retailer": "Hypermart",
+    "link": "https://www.hemat.id/harga/sensodyne.pasta-gigi.00034044-fresh-mint-100-gr/#1149380",
+    "category": "pasta-gigi",
+    "scrapedAt": "2026-12-15T09:49:25.787Z"
+  },
+  {
+    "name": "Colgate Toothpaste Optic White Purple 100 gr",
+    "price": 41500,
+    "pricePerUnit": 16600,
+    "retailer": "Indomaret",
+    "link": "https://www.hemat.id/harga/colgate.toothpaste-optic-white.00067412-purple-100-gr/#1151051",
+    "category": "pasta-gigi",
+    "scrapedAt": "2026-12-15T09:49:25.787Z"
+  },
+  {
+    "name": "Rinso Liquid Detergent Molto Japanese Peach, Molto Micellar Soft, Molto Pink Rose Fresh 700 ml",
+    "price": 15000,
+    "pricePerUnit": 11250,
+    "retailer": "Indomaret",
+    "link": "https://www.hemat.id/harga/rinso.liquid-detergent.00031890-molto-japanese-peach-700-ml/#1151133",
+    "category": "deterjen-cair",
+    "scrapedAt": "2026-12-15T09:49:28.328Z"
+  },
+  {
+    "name": "So Klin Liquid Detergent Eau De Parfum Maison de Fleur, Bleu Petale 700 ml",
+    "price": 14600,
+    "pricePerUnit": 10950,
+    "retailer": "Indomaret",
+    "link": "https://www.hemat.id/katalog/so-klin.deterjen-cair/#1151127",
+    "category": "deterjen-cair",
+    "scrapedAt": "2026-12-15T09:49:28.328Z"
+  },
+  {
+    "name": "Sosoft Deterjen Cair 1500 ml",
+    "price": 23650,
+    "pricePerUnit": 8278,
+    "retailer": "Yogya",
+    "link": "https://www.hemat.id/harga/sosoft.deterjen-cair.00090722-rose-and-waterlily-1500-ml/#1150075",
+    "category": "deterjen-cair",
+    "scrapedAt": "2026-12-15T09:49:28.328Z"
+  },
+  {
+    "name": "Sayang Liquid Detergent 700 ml  x 2 botol",
+    "price": 24000,
+    "pricePerUnit": 9000,
+    "retailer": "Hypermart",
+    "link": "https://www.hemat.id/harga/sayang.liquid-detergent.00093180-lavender-700-ml/#1152148",
+    "category": "deterjen-cair",
+    "scrapedAt": "2026-12-15T09:49:28.328Z"
+  },
+  {
+    "name": "Attack Jaz1 DeterGel Semerbak Cinta, Plus Softener, Purple Blossom, Sparkling Blooming, Hygiene Plus Protection, Romantic Flowers, Sweet Glamour 1200 gr",
+    "price": 22600,
+    "pricePerUnit": 9888,
+    "retailer": "Hypermart",
+    "link": "https://www.hemat.id/harga/attack.jaz1-detergel.00086860-semerbak-cinta-1200-gr/#1149378",
+    "category": "deterjen-cair",
+    "scrapedAt": "2026-12-15T09:49:28.328Z"
+  },
+  {
+    "name": "Gentle Gen Deterjen All Variants 700 ml",
+    "price": 13900,
+    "pricePerUnit": 10425,
+    "retailer": "LotteMart",
+    "link": "https://www.hemat.id/harga/gentle-gen.deterjen.00087176-anti-keringat-700-ml/#1149814",
+    "category": "deterjen-cair",
+    "scrapedAt": "2026-12-15T09:49:28.328Z"
+  },
+  {
+    "name": "Mamy Poko Pants Xtra Kering S-38, M-32, L-28 38 pcs",
+    "price": 53500,
+    "pricePerUnit": 1408,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/harga/mamy-poko.pants-xtra-kering.00070003-s-38-38-pcs/#1146359",
+    "category": "popok-celana",
+    "scrapedAt": "2026-12-15T09:49:30.922Z"
+  },
+  {
+    "name": "Sweety Bronze Pants Dry X-Pert S-36+2, M-32, L-28, XXL20+3 36 pcs",
+    "price": 50900,
+    "pricePerUnit": 1414,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/harga/sweety.bronze-pants-dry-x-pert.00092485-s-36-2-38-pcs/#1146374",
+    "category": "popok-celana",
+    "scrapedAt": "2026-12-15T09:49:30.922Z"
+  },
+  {
+    "name": "Merries Pants Good Skin S40 40 pcs",
+    "price": 54900,
+    "pricePerUnit": 1373,
+    "retailer": "Hypermart",
+    "link": "https://www.hemat.id/harga/merries.pants-good-skin.00024521-s-40-40-pcs/#1151878",
+    "category": "popok-celana",
+    "scrapedAt": "2026-12-15T09:49:30.922Z"
+  },
+  {
+    "name": "Fitti Pants S40 40 pcs",
+    "price": 43500,
+    "pricePerUnit": 1088,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/harga/fitti.pants.00083318-s-40-40-pcs/#1146376",
+    "category": "popok-celana",
+    "scrapedAt": "2026-12-15T09:49:30.922Z"
+  },
+  {
+    "name": "Baby Happy Baby Diapers Pants Fun & Comfort M32 32 pcs",
+    "price": 42900,
+    "pricePerUnit": 1341,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/katalog/baby-happy.popok-celana/#1146371",
+    "category": "popok-celana",
+    "scrapedAt": "2026-12-15T09:49:30.922Z"
+  },
+  {
+    "name": "Happy Nappy Smart Pantz Diaper M32 32 pcs",
+    "price": 44500,
+    "pricePerUnit": 1391,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/harga/happy-nappy.smart-pantz-diaper.00069732-m-32-32-pcs/#1151265",
+    "category": "popok-celana",
+    "scrapedAt": "2026-12-15T09:49:30.922Z"
+  },
+  {
+    "name": "Babies Joy Comfy Fit Baby Diapers Pants L28 28 pcs",
+    "price": 41900,
+    "pricePerUnit": 1496,
+    "retailer": "Hypermart",
+    "link": "https://www.hemat.id/katalog/babies-joy.popok-celana/#1152195",
+    "category": "popok-celana",
+    "scrapedAt": "2026-12-15T09:49:30.922Z"
+  },
+  {
+    "name": "Makuku Dry & Care Celana M48 48 pcs",
+    "price": 79900,
+    "pricePerUnit": 1665,
+    "retailer": "Yogya",
+    "link": "https://www.hemat.id/katalog/makuku.popok-celana/#1150125",
+    "category": "popok-celana",
+    "scrapedAt": "2026-12-15T09:49:30.922Z"
+  },
+  {
+    "name": "Pokana Mosafe Sap Diapers M26, L24 26 pcs",
+    "price": 47400,
+    "pricePerUnit": 1823,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/katalog/pokana.popok-celana/#1146381",
+    "category": "popok-celana",
+    "scrapedAt": "2026-12-15T09:49:30.922Z"
+  },
+  {
+    "name": "Mom Baby Pants Ekonomis M42, L40 1 pcs",
+    "price": 69000,
+    "pricePerUnit": 69000,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/katalog/mom-baby.popok-celana/#1146671",
+    "category": "popok-celana",
+    "scrapedAt": "2026-12-15T09:49:30.922Z"
+  },
+  {
+    "name": "Ayam Broiler 700 gr",
+    "price": 37000,
+    "pricePerUnit": 53,
+    "retailer": "TIP TOP",
+    "link": "https://www.hemat.id/katalog/daging-ayam/#1147051",
+    "category": "daging-ayam",
+    "scrapedAt": "2026-12-15T09:49:34.962Z"
+  },
+  {
+    "name": "Beef Liver (Hati Sapi 100 gr",
+    "price": 6690,
+    "pricePerUnit": 67,
+    "retailer": "TIP TOP",
+    "link": "https://www.hemat.id/harga/beef-liver-hati-sapi.00088855-100-gr/#1147030",
+    "category": "daging-sapi",
+    "scrapedAt": "2026-12-15T09:49:38.480Z"
+  },
+  {
+    "name": "Choice L Daging Giling Sapi 500 gr",
+    "price": 64500,
+    "pricePerUnit": 129,
+    "retailer": "LotteMart",
+    "link": "https://www.hemat.id/harga/choice-l.daging-giling-sapi.00068281-500-gr/#1151621",
+    "category": "daging-sapi",
+    "scrapedAt": "2026-12-15T09:49:38.480Z"
+  },
+  {
+    "name": "Wilson Meier Smoked Beef 200 gr",
+    "price": 28500,
+    "pricePerUnit": 143,
+    "retailer": "Hypermart",
+    "link": "https://www.hemat.id/katalog/wilson-meier.daging-sapi/#1151791",
+    "category": "daging-sapi",
+    "scrapedAt": "2026-12-15T09:49:38.480Z"
+  },
+  {
+    "name": "Villa Smoked Beef 225 gr",
+    "price": 46550,
+    "pricePerUnit": 207,
+    "retailer": "Superindo",
+    "link": "https://www.hemat.id/harga/villa.smoked-beef.00038711-225-gr/#1150319",
+    "category": "daging-sapi",
+    "scrapedAt": "2026-12-15T09:49:38.480Z"
+  },
+  {
+    "name": "Telur Ayam Negeri 10 pcs",
+    "price": 17900,
+    "pricePerUnit": 1790,
+    "retailer": "Indomaret",
+    "link": "https://www.hemat.id/harga/telur-ayam.00003010-negeri-10-pcs/#1150773",
+    "category": "telur",
+    "scrapedAt": "2026-12-15T09:49:41.344Z"
+  },
+  {
+    "name": "Happy Egg Telur Omega 10 pcs",
+    "price": 19900,
+    "pricePerUnit": 1990,
+    "retailer": "Superindo",
+    "link": "https://www.hemat.id/katalog/happy-egg.telur/#1150448",
+    "category": "telur",
+    "scrapedAt": "2026-12-15T09:49:41.344Z"
+  },
+  {
+    "name": "Berkah Mandiri Mandiri Telur Omega 3 10 pcs",
+    "price": 28650,
+    "pricePerUnit": 2865,
+    "retailer": "Yogya",
+    "link": "https://www.hemat.id/katalog/berkah-mandiri.telur/#1149685",
+    "category": "telur",
+    "scrapedAt": "2026-12-15T09:49:41.344Z"
+  },
+  {
+    "name": "So Good Fresh Healthy Omega Egg 10 pcs",
+    "price": 32650,
+    "pricePerUnit": 3265,
+    "retailer": "Yogya",
+    "link": "https://www.hemat.id/katalog/so-good.telur/#1149686",
+    "category": "telur",
+    "scrapedAt": "2026-12-15T09:49:41.344Z"
+  }
+]
