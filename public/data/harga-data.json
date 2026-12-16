@@ -1,12 +1,12 @@
 [
   {
-    "name": "Fukumi Beras Porang 280 gr  x 2 box",
-    "price": 109800,
-    "pricePerUnit": 980357,
-    "retailer": "LotteMart",
-    "link": "https://www.hemat.id/harga/fukumi.beras-porang.00094732-280-gr/#1149880",
-    "category": "beras",
-    "scrapedAt": "2026-12-16T16:52:56.427Z"
+    "name": "Bimoli Minyak Goreng 2000 ml",
+    "price": 41900,
+    "pricePerUnit": 20950,
+    "retailer": "Indomaret",
+    "link": "https://www.hemat.id/harga/bimoli.minyak-goreng.00007533-2000-ml/#1150978",
+    "category": "minyak-goreng",
+    "scrapedAt": "2026-12-16T23:52:08.460Z"
   },
   {
     "name": "Tropical Minyak Goreng 1000 ml",
@@ -15,7 +15,7 @@
     "retailer": "LotteMart",
     "link": "https://www.hemat.id/harga/tropical.minyak-goreng.00037713-1000-ml/#1151652",
     "category": "minyak-goreng",
-    "scrapedAt": "2026-12-16T16:53:04.799Z"
+    "scrapedAt": "2026-12-16T23:52:08.460Z"
   },
   {
     "name": "Sunco Minyak Goreng 2000 ml",
@@ -24,52 +24,16 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/harga/sunco.minyak-goreng.00036022-2000-ml/#1152664",
     "category": "minyak-goreng",
-    "scrapedAt": "2026-12-16T16:53:04.799Z"
+    "scrapedAt": "2026-12-16T23:52:08.460Z"
   },
   {
     "name": "Sunco Minyak Goreng 2000 ml",
-    "price": 37900,
-    "pricePerUnit": 18950,
-    "retailer": "LotteMart",
-    "link": "https://www.hemat.id/harga/sunco.minyak-goreng.00036022-2000-ml/#1149787",
+    "price": 36500,
+    "pricePerUnit": 18250,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/harga/sunco.minyak-goreng.00036022-2000-ml/#1152664",
     "category": "minyak-goreng",
-    "scrapedAt": "2026-12-16T16:53:04.799Z"
-  },
-  {
-    "name": "Sunco Minyak Goreng 2000 ml",
-    "price": 37900,
-    "pricePerUnit": 18950,
-    "retailer": "LotteMart",
-    "link": "https://www.hemat.id/harga/sunco.minyak-goreng.00036022-2000-ml/#1149787",
-    "category": "minyak-goreng",
-    "scrapedAt": "2026-12-16T16:53:04.799Z"
-  },
-  {
-    "name": "Sunco Minyak Goreng 2000 ml",
-    "price": 37900,
-    "pricePerUnit": 18950,
-    "retailer": "LotteMart",
-    "link": "https://www.hemat.id/harga/sunco.minyak-goreng.00036022-2000-ml/#1149787",
-    "category": "minyak-goreng",
-    "scrapedAt": "2026-12-16T16:53:04.799Z"
-  },
-  {
-    "name": "Sunco Minyak Goreng 2000 ml",
-    "price": 37900,
-    "pricePerUnit": 18950,
-    "retailer": "LotteMart",
-    "link": "https://www.hemat.id/harga/sunco.minyak-goreng.00036022-2000-ml/#1149787",
-    "category": "minyak-goreng",
-    "scrapedAt": "2026-12-16T16:53:04.799Z"
-  },
-  {
-    "name": "Sunco Minyak Goreng 2000 ml",
-    "price": 37900,
-    "pricePerUnit": 18950,
-    "retailer": "LotteMart",
-    "link": "https://www.hemat.id/harga/sunco.minyak-goreng.00036022-2000-ml/#1149787",
-    "category": "minyak-goreng",
-    "scrapedAt": "2026-12-16T16:53:04.799Z"
+    "scrapedAt": "2026-12-16T23:52:08.460Z"
   },
   {
     "name": "Sania Minyak Goreng 2000 ml",
@@ -78,16 +42,7 @@
     "retailer": "Hypermart",
     "link": "https://www.hemat.id/harga/sania.minyak-goreng.00032969-2000-ml/#1151867",
     "category": "minyak-goreng",
-    "scrapedAt": "2026-12-16T16:53:04.799Z"
-  },
-  {
-    "name": "365 Minyak Goreng 2000 ml",
-    "price": 39900,
-    "pricePerUnit": 19950,
-    "retailer": "Superindo",
-    "link": "https://www.hemat.id/harga/365.minyak-goreng.00003905-2000-ml/#1150268",
-    "category": "minyak-goreng",
-    "scrapedAt": "2026-12-16T16:53:04.799Z"
+    "scrapedAt": "2026-12-16T23:52:08.460Z"
   },
   {
     "name": "Alfamidi Minyak Goreng 2000 ml",
@@ -96,7 +51,43 @@
     "retailer": "Alfamidi",
     "link": "https://www.hemat.id/harga/alfamidi.minyak-goreng.00076198-2000-ml/#1152691",
     "category": "minyak-goreng",
-    "scrapedAt": "2026-12-16T16:53:04.799Z"
+    "scrapedAt": "2026-12-16T23:52:08.460Z"
+  },
+  {
+    "name": "Fortune Minyak Goreng 2000 ml",
+    "price": 40900,
+    "pricePerUnit": 20450,
+    "retailer": "Superindo",
+    "link": "https://www.hemat.id/harga/fortune.minyak-goreng.00014395-2000-ml/#1152953",
+    "category": "minyak-goreng",
+    "scrapedAt": "2026-12-16T23:52:08.460Z"
+  },
+  {
+    "name": "365 Minyak Goreng 1000 ml",
+    "price": 20900,
+    "pricePerUnit": 20900,
+    "retailer": "Superindo",
+    "link": "https://www.hemat.id/harga/365.minyak-goreng.00003905-1000-ml/#1152960",
+    "category": "minyak-goreng",
+    "scrapedAt": "2026-12-16T23:52:08.460Z"
+  },
+  {
+    "name": "Ikan Dorang Spesial Minyak Goreng Kelapa 950 ml",
+    "price": 49700,
+    "pricePerUnit": 52316,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/harga/ikan-dorang.spesial-minyak-goreng-kelapa.00017886-950-ml/#1153843",
+    "category": "minyak-goreng",
+    "scrapedAt": "2026-12-16T23:52:08.460Z"
+  },
+  {
+    "name": "Filippo Berio Olive Oil Pure 250 ml",
+    "price": 61900,
+    "pricePerUnit": 247600,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/harga/filippo-berio.olive-oil.00066531-pure-250-ml/#1153613",
+    "category": "minyak-goreng",
+    "scrapedAt": "2026-12-16T23:52:08.460Z"
   },
   {
     "name": "Ultra Milk Susu UHT Coklat, Low Fat Coklat 1000 ml",
@@ -105,7 +96,7 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/harga/ultra-milk.susu-uht.00065705-coklat-1000-ml/#1151291",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
     "name": "Indomilk Susu Cair Botol Stroberi, Vanila, Cokelat, Melon, Vanilla Marie 190 ml",
@@ -114,52 +105,16 @@
     "retailer": "Yogya",
     "link": "https://www.hemat.id/harga/indomilk.susu-cair-botol.00067288-stroberi-190-ml/#1149898",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
-    "name": "Diamond Milk UHT Low Fat High Calcium, Full Cream, Chocolate 1000 ml",
-    "price": 19900,
-    "pricePerUnit": 19900,
-    "retailer": "Superindo",
-    "link": "https://www.hemat.id/harga/diamond.milk-uht.00066899-low-fat-high-calcium-1000-ml/#1150427",
+    "name": "Diamond Milk UHT Full Cream, Low Fat High Calcium, Chocolate 1000 ml",
+    "price": 21900,
+    "pricePerUnit": 21900,
+    "retailer": "Hypermart",
+    "link": "https://www.hemat.id/harga/diamond.milk-uht.00066899-full-cream-1000-ml/#1151981",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
-  },
-  {
-    "name": "Frisian Flag Susu UHT Purefarm Full Cream, Swiss Chocolate 946 ml",
-    "price": 16900,
-    "pricePerUnit": 17865,
-    "retailer": "LotteMart",
-    "link": "https://www.hemat.id/harga/frisian-flag.susu-uht-purefarm.00066508-full-cream-946-ml/#1149782",
-    "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
-  },
-  {
-    "name": "Greenfields UHT Full Cream, Chocolate, Strawberry 105 ml  x 3 tpk",
-    "price": 10500,
-    "pricePerUnit": 33333,
-    "retailer": "Indomaret",
-    "link": "https://www.hemat.id/harga/greenfields.uht.00071121-full-cream-105-ml/#1151289",
-    "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
-  },
-  {
-    "name": "Cimory Susu UHT No Added Sugar Matcha, Chocolate 225 ml",
-    "price": 6900,
-    "pricePerUnit": 30667,
-    "retailer": "Alfamart",
-    "link": "https://www.hemat.id/katalog/cimory.susu-uht/#1153932",
-    "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
-  },
-  {
-    "name": "Ultra Milk Susu UHT Coklat, Low Fat Coklat 1000 ml",
-    "price": 19900,
-    "pricePerUnit": 19900,
-    "retailer": "Indomaret",
-    "link": "https://www.hemat.id/harga/ultra-milk.susu-uht.00065705-coklat-1000-ml/#1151291",
-    "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
     "name": "Frisian Flag Susu UHT Purefarm Full Cream, Coconut Delight, Swiss Chocolate 946 ml",
@@ -168,7 +123,7 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/harga/frisian-flag.susu-uht-purefarm.00066508-full-cream-946-ml/#1153648",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
     "name": "Greenfields UHT Full Cream, Chocolate, Strawberry 105 ml  x 3 tpk",
@@ -177,7 +132,7 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/harga/greenfields.uht.00071121-full-cream-105-ml/#1151289",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
     "name": "Cimory Susu UHT No Added Sugar Matcha, Chocolate 225 ml",
@@ -186,7 +141,43 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/katalog/cimory.susu-uht/#1153932",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
+  },
+  {
+    "name": "Ultra Milk Susu UHT Coklat, Low Fat Coklat 1000 ml",
+    "price": 19900,
+    "pricePerUnit": 19900,
+    "retailer": "Indomaret",
+    "link": "https://www.hemat.id/harga/ultra-milk.susu-uht.00065705-coklat-1000-ml/#1151291",
+    "category": "susu-uht",
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
+  },
+  {
+    "name": "Frisian Flag Susu UHT Purefarm Full Cream, Coconut Delight, Swiss Chocolate 946 ml",
+    "price": 20800,
+    "pricePerUnit": 21987,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/harga/frisian-flag.susu-uht-purefarm.00066508-full-cream-946-ml/#1153648",
+    "category": "susu-uht",
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
+  },
+  {
+    "name": "Greenfields UHT Full Cream, Chocolate, Strawberry 105 ml  x 3 tpk",
+    "price": 10500,
+    "pricePerUnit": 33333,
+    "retailer": "Indomaret",
+    "link": "https://www.hemat.id/harga/greenfields.uht.00071121-full-cream-105-ml/#1151289",
+    "category": "susu-uht",
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
+  },
+  {
+    "name": "Cimory Susu UHT No Added Sugar Matcha, Chocolate 225 ml",
+    "price": 6900,
+    "pricePerUnit": 30667,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/katalog/cimory.susu-uht/#1153932",
+    "category": "susu-uht",
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
     "name": "Ultra Milk Susu UHT Moka, Stroberi, Coklat 250 ml  x 2 tpk",
@@ -195,7 +186,7 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/harga/ultra-milk.susu-uht.00065705-moka-250-ml/#1151292",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
     "name": "Indomilk Susu Cair Botol Stroberi, Vanila, Cokelat, Melon, Vanilla Marie 190 ml",
@@ -204,25 +195,16 @@
     "retailer": "Yogya",
     "link": "https://www.hemat.id/harga/indomilk.susu-cair-botol.00067288-stroberi-190-ml/#1149898",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
-    "name": "Diamond Milk UHT Full Cream 1000 ml",
-    "price": 20500,
-    "pricePerUnit": 20500,
-    "retailer": "LotteMart",
-    "link": "https://www.hemat.id/harga/diamond.milk-uht.00066899-full-cream-1000-ml/#1149727",
+    "name": "Frisian Flag Susu UHT Purefarm Full Cream, Coconut Delight, Swiss Chocolate 946 ml",
+    "price": 20800,
+    "pricePerUnit": 21987,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/harga/frisian-flag.susu-uht-purefarm.00066508-full-cream-946-ml/#1153648",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
-  },
-  {
-    "name": "Frisian Flag Susu UHT Purefarm Full Cream, Swiss Chocolate 946 ml",
-    "price": 16900,
-    "pricePerUnit": 17865,
-    "retailer": "LotteMart",
-    "link": "https://www.hemat.id/harga/frisian-flag.susu-uht-purefarm.00066508-full-cream-946-ml/#1149782",
-    "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
     "name": "Greenfields UHT Full Cream, Chocolate, Strawberry 105 ml  x 3 tpk",
@@ -231,7 +213,7 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/harga/greenfields.uht.00071121-full-cream-105-ml/#1151289",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
     "name": "Cimory Susu UHT No Added Sugar Matcha, Chocolate 225 ml",
@@ -240,7 +222,7 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/katalog/cimory.susu-uht/#1153932",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
     "name": "Ultra Milk Susu UHT Coklat, Low Fat Coklat 1000 ml",
@@ -249,16 +231,16 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/harga/ultra-milk.susu-uht.00065705-coklat-1000-ml/#1151291",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
-    "name": "Diamond Milk UHT Low Fat High Calcium, Full Cream, Chocolate 1000 ml",
-    "price": 19900,
-    "pricePerUnit": 19900,
-    "retailer": "Superindo",
-    "link": "https://www.hemat.id/harga/diamond.milk-uht.00066899-low-fat-high-calcium-1000-ml/#1150427",
+    "name": "Diamond Milk UHT Full Cream, Low Fat High Calcium, Chocolate 1000 ml",
+    "price": 21900,
+    "pricePerUnit": 21900,
+    "retailer": "Hypermart",
+    "link": "https://www.hemat.id/harga/diamond.milk-uht.00066899-full-cream-1000-ml/#1151981",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
     "name": "Ultra Milk Susu UHT Coklat, Low Fat Coklat 1000 ml",
@@ -267,25 +249,25 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/harga/ultra-milk.susu-uht.00065705-coklat-1000-ml/#1151291",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
-    "name": "Diamond Milk UHT Low Fat High Calcium, Full Cream, Chocolate 1000 ml",
-    "price": 19900,
-    "pricePerUnit": 19900,
-    "retailer": "Superindo",
-    "link": "https://www.hemat.id/harga/diamond.milk-uht.00066899-low-fat-high-calcium-1000-ml/#1150427",
+    "name": "Diamond Milk UHT Full Cream, Low Fat High Calcium, Chocolate 1000 ml",
+    "price": 21900,
+    "pricePerUnit": 21900,
+    "retailer": "Hypermart",
+    "link": "https://www.hemat.id/harga/diamond.milk-uht.00066899-full-cream-1000-ml/#1151981",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
-    "name": "Frisian Flag Susu UHT Purefarm Full Cream, Swiss Chocolate 946 ml",
-    "price": 16900,
-    "pricePerUnit": 17865,
-    "retailer": "LotteMart",
-    "link": "https://www.hemat.id/harga/frisian-flag.susu-uht-purefarm.00066508-full-cream-946-ml/#1149782",
+    "name": "Frisian Flag Susu UHT Purefarm Full Cream, Coconut Delight, Swiss Chocolate 946 ml",
+    "price": 20800,
+    "pricePerUnit": 21987,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/harga/frisian-flag.susu-uht-purefarm.00066508-full-cream-946-ml/#1153648",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
     "name": "Ultra Milk Susu UHT Moka, Stroberi, Coklat 250 ml  x 2 tpk",
@@ -294,16 +276,16 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/harga/ultra-milk.susu-uht.00065705-moka-250-ml/#1151292",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
-    "name": "Indomilk Susu UHT Kids Cokelat 115 ml X 40 pcs",
-    "price": 94900,
-    "pricePerUnit": 2579,
-    "retailer": "Superindo",
-    "link": "https://www.hemat.id/harga/indomilk.susu-uht-kids.00003352-cokelat-115-ml-40-pcs/#1150449",
+    "name": "Indomilk Susu UHT Kids Cokelat, Vanila, Banana, Stroberi, Full Cream, Less Sugar Cokelat, Less Sugar 115 ml",
+    "price": 94500,
+    "pricePerUnit": 102717,
+    "retailer": "Hypermart",
+    "link": "https://www.hemat.id/harga/indomilk.susu-uht-kids.00003352-cokelat-115-ml/#1149393",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
     "name": "Greenfields UHT Full Cream, Chocolate, Strawberry 105 ml  x 3 tpk",
@@ -312,16 +294,16 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/harga/greenfields.uht.00071121-full-cream-105-ml/#1151289",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
-    "name": "Ultra Milk Susu UHT Moka, Stroberi, Taro, Karamel, Coklat, Full Cream, Low Fat Coklat, Low Fat Full Cream 200 ml  x 2 tpk",
-    "price": 9900,
-    "pricePerUnit": 6188,
-    "retailer": "LotteMart",
-    "link": "https://www.hemat.id/harga/ultra-milk.susu-uht.00065705-moka-200-ml/#1149731",
+    "name": "Ultra Milk Susu UHT Moka, Stroberi, Coklat 250 ml  x 2 tpk",
+    "price": 15300,
+    "pricePerUnit": 7650,
+    "retailer": "Indomaret",
+    "link": "https://www.hemat.id/harga/ultra-milk.susu-uht.00065705-moka-250-ml/#1151292",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
     "name": "Indomilk Susu Cair Botol Stroberi, Vanila, Cokelat, Melon, Vanilla Marie 190 ml",
@@ -330,7 +312,7 @@
     "retailer": "Yogya",
     "link": "https://www.hemat.id/harga/indomilk.susu-cair-botol.00067288-stroberi-190-ml/#1149898",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
     "name": "Diamond Milk UHT Strawberry, Marshmallow, Chocolate, Bubble Gum, Full Cream, Low Fat High Calcium 200 ml",
@@ -339,16 +321,16 @@
     "retailer": "Superindo",
     "link": "https://www.hemat.id/harga/diamond.milk-uht.00066899-strawberry-200-ml/#1152943",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
-    "name": "Frisian Flag Susu UHT Purefarm Full Cream, Strawberry 225 ml  x 2 tpk",
+    "name": "Frisian Flag Susu UHT Purefarm Swiss Chocolate, Full Cream 225 ml  x 2 tpk",
     "price": 10800,
     "pricePerUnit": 6000,
-    "retailer": "Indomaret",
-    "link": "https://www.hemat.id/harga/frisian-flag.susu-uht-purefarm.00066508-full-cream-225-ml/#1150618",
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/harga/frisian-flag.susu-uht-purefarm.00066508-swiss-chocolate-225-ml/#1153624",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
     "name": "Cimory Susu UHT No Added Sugar Matcha, Chocolate 225 ml",
@@ -357,7 +339,7 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/katalog/cimory.susu-uht/#1153932",
     "category": "susu-uht",
-    "scrapedAt": "2026-12-16T16:53:19.877Z"
+    "scrapedAt": "2026-12-16T23:52:25.638Z"
   },
   {
     "name": "Indomie Mi Goreng Jumbo Spesial 129 gr  x 3 pcs",
@@ -366,7 +348,7 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/harga/indomie.mi-goreng-jumbo.00018487-spesial-129-gr/#1151183",
     "category": "mie",
-    "scrapedAt": "2026-12-16T16:53:23.949Z"
+    "scrapedAt": "2026-12-16T23:52:30.684Z"
   },
   {
     "name": "Sedaap Mie Goreng Original 90 gr X 5 pcs",
@@ -375,7 +357,7 @@
     "retailer": "Hypermart",
     "link": "https://www.hemat.id/harga/sedaap.mie-goreng.00084415-original-90-gr-5-pcs/#1149367",
     "category": "mie",
-    "scrapedAt": "2026-12-16T16:53:23.949Z"
+    "scrapedAt": "2026-12-16T23:52:30.684Z"
   },
   {
     "name": "Mie Cap Ayam 2 Telor Mi Kering Mi Telor Lebar Keriting, Mi Telor, Mi Telor Luxuries, Lebar, Besar, Kecil, Kuning, Merah, Daging & Telur, Ayam 200 gr  x 2 pcs",
@@ -384,7 +366,7 @@
     "retailer": "Hypermart",
     "link": "https://www.hemat.id/harga/mie-cap-ayam-2-telor.mi-kering.00084473-mi-telor-lebar-keriting-200-gr/#1152100",
     "category": "mie",
-    "scrapedAt": "2026-12-16T16:53:23.949Z"
+    "scrapedAt": "2026-12-16T23:52:30.684Z"
   },
   {
     "name": "Sukses's Mie Goreng Isi 2 All Variants 126 gr  x 3 pcs",
@@ -393,7 +375,7 @@
     "retailer": "Alfamidi",
     "link": "https://www.hemat.id/harga/suksess.mie-goreng-isi-2.00067516-aceh-140-gr/#1153519",
     "category": "mie",
-    "scrapedAt": "2026-12-16T16:53:23.949Z"
+    "scrapedAt": "2026-12-16T23:52:30.684Z"
   },
   {
     "name": "Giv Body Wash Rose Water & Argan Oil, Saffron & Niacinamide, Mulberry & Collagen, Pearl & Sakura, Bengkoang & Yoghurt, Hijab Tin & Zaitun, Hijab Oud & Glutacinamide, Passion Flowers & Sweet Berry, White Flowers and Vanilla, Damask Rose & Cherry Blossom, Goat's Milk & Almond Oil, Fresh White Lemon & Jojoba Oil 400 ml",
@@ -402,7 +384,7 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/harga/giv.body-wash.00015741-rose-water-and-argan-oil-400-ml/#1151079",
     "category": "mie",
-    "scrapedAt": "2026-12-16T16:53:23.949Z"
+    "scrapedAt": "2026-12-16T23:52:30.684Z"
   },
   {
     "name": "Indomie Pop Mie Instan Ayam Bawang, Baso 75 gr  x 2 pcs",
@@ -411,7 +393,7 @@
     "retailer": "Alfamidi",
     "link": "https://www.hemat.id/harga/indomie-pop-mie.instan.00003330-ayam-bawang-75-gr/#1153101",
     "category": "mie",
-    "scrapedAt": "2026-12-16T16:53:23.949Z"
+    "scrapedAt": "2026-12-16T23:52:30.684Z"
   },
   {
     "name": "Indomaret Instant Cup Noodle Ayam Pedas, Mie Goreng Pedas, ala Indonesia 88 gr",
@@ -420,16 +402,16 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/katalog/indomaret.mie/#1151067",
     "category": "mie",
-    "scrapedAt": "2026-12-16T16:53:23.949Z"
+    "scrapedAt": "2026-12-16T23:52:30.684Z"
   },
   {
-    "name": "Nongshim Noodle Shin Ramyun Spicy Mushroom 120 gr",
-    "price": 8900,
-    "pricePerUnit": 5414,
-    "retailer": "Superindo",
-    "link": "https://www.hemat.id/harga/nongshim.noodle.00084530-shin-ramyun-spicy-mushroom-120-gr/#1152935",
+    "name": "Nongshim Noodle Neoguri Udon, Shin Ramyun Shrimp Flavor, Shin Ramyun Spicy Mushroom 120 gr",
+    "price": 12400,
+    "pricePerUnit": 7543,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/harga/nongshim.noodle.00084530-neoguri-udon-120-gr/#1154505",
     "category": "mie",
-    "scrapedAt": "2026-12-16T16:53:23.949Z"
+    "scrapedAt": "2026-12-16T23:52:30.684Z"
   },
   {
     "name": "Samyang Hot Chicken Ramen Stew Type 145 gr",
@@ -438,7 +420,7 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/harga/samyang.hot-chicken-ramen.00032904-stew-type-145-gr/#1154062",
     "category": "mie",
-    "scrapedAt": "2026-12-16T16:53:23.949Z"
+    "scrapedAt": "2026-12-16T23:52:30.684Z"
   },
   {
     "name": "Alami Noodle For Kids Chicken Dry Ramen, Miso Soup Ramen 64 gr",
@@ -447,7 +429,7 @@
     "retailer": "Yogya",
     "link": "https://www.hemat.id/katalog/alami.mie/#1149907",
     "category": "mie",
-    "scrapedAt": "2026-12-16T16:53:23.949Z"
+    "scrapedAt": "2026-12-16T23:52:30.684Z"
   },
   {
     "name": "Kapal Api Kopi Bubuk Special 350 gr",
@@ -456,7 +438,7 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/harga/kapal-api.kopi-bubuk-special.00019339-350-gr/#1153647",
     "category": "kopi",
-    "scrapedAt": "2026-12-16T16:53:28.736Z"
+    "scrapedAt": "2026-12-16T23:52:35.116Z"
   },
   {
     "name": "Caffino Coffee Ready To Drink Oat Cappuccino, Milky Espresso, Spanish Latte 200 ml",
@@ -465,7 +447,7 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/katalog/caffino.kopi/#1151294",
     "category": "kopi",
-    "scrapedAt": "2026-12-16T16:53:28.736Z"
+    "scrapedAt": "2026-12-16T23:52:35.116Z"
   },
   {
     "name": "Point Coffee Coffee Drink Cappuccino, Aren Latte, Golden Caramel 210 ml",
@@ -474,7 +456,7 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/katalog/point-coffee.kopi/#1151295",
     "category": "kopi",
-    "scrapedAt": "2026-12-16T16:53:28.736Z"
+    "scrapedAt": "2026-12-16T23:52:35.117Z"
   },
   {
     "name": "Kopi Kenangan Ready to Drink Caffe Latte, Indonesiano 200 ml",
@@ -483,7 +465,7 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/katalog/kopi-kenangan.kopi/#1154116",
     "category": "kopi",
-    "scrapedAt": "2026-12-16T16:53:28.736Z"
+    "scrapedAt": "2026-12-16T23:52:35.117Z"
   },
   {
     "name": "Torabika Cappuccino Extra Choco Granule 25 gr X 10 sachet",
@@ -492,7 +474,7 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/harga/torabika.cappuccino.00037415-extra-choco-granule-25-gr-10-sachet/#1150985",
     "category": "kopi",
-    "scrapedAt": "2026-12-16T16:53:28.736Z"
+    "scrapedAt": "2026-12-16T23:52:35.117Z"
   },
   {
     "name": "Top Coffee Gula Aren Susu, Mokachinno Double Shot, Avocado 22 gr X 9 sachet",
@@ -501,7 +483,7 @@
     "retailer": "Alfamidi",
     "link": "https://www.hemat.id/harga/top-coffee.gula-aren.00084334-22-gr-9-sachet/#1153085",
     "category": "kopi",
-    "scrapedAt": "2026-12-16T16:53:28.736Z"
+    "scrapedAt": "2026-12-16T23:52:35.117Z"
   },
   {
     "name": "Good Day Instant Coffee 3 in 1 Mocacinno, Chococinno, Coolin' Coffee, Vanilla Latte, The Original, Carrebian Nut, Rock Salt Caramello 20 gr X 10 sachet",
@@ -510,7 +492,7 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/harga/good-day.instant-coffee-3-in-1.00016134-mocacinno-20-gr-10-sachet/#1153649",
     "category": "kopi",
-    "scrapedAt": "2026-12-16T16:53:28.736Z"
+    "scrapedAt": "2026-12-16T23:52:35.117Z"
   },
   {
     "name": "Luwak White Koffie Original 20 gr X 10 sachet",
@@ -519,7 +501,7 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/harga/luwak.white-koffie.00022946-original-20-gr-10-sachet/#1152668",
     "category": "kopi",
-    "scrapedAt": "2026-12-16T16:53:28.736Z"
+    "scrapedAt": "2026-12-16T23:52:35.117Z"
   },
   {
     "name": "Indocafe Coffeemix 3in1 20 gr X 30 sachet",
@@ -528,25 +510,16 @@
     "retailer": "Hypermart",
     "link": "https://www.hemat.id/harga/indocafe.coffeemix.00018032-3-in-1-20-gr-30-sachet/#1151873",
     "category": "kopi",
-    "scrapedAt": "2026-12-16T16:53:28.736Z"
+    "scrapedAt": "2026-12-16T23:52:35.117Z"
   },
   {
-    "name": "Nescafe Kopi Instant Ice Roast Americano 2 gr X 10 pcs",
-    "price": 13900,
-    "pricePerUnit": 41700,
-    "retailer": "LotteMart",
-    "link": "https://www.hemat.id/katalog/nescafe.kopi/#1149729",
-    "category": "kopi",
-    "scrapedAt": "2026-12-16T16:53:28.736Z"
-  },
-  {
-    "name": "Lifebuoy Body Wash Mild Care, Lemon Fresh 825 ml  x 2 pouch",
-    "price": 54900,
-    "pricePerUnit": 3327,
-    "retailer": "LotteMart",
-    "link": "https://www.hemat.id/harga/lifebuoy.body-wash.00022067-mild-care-825-ml/#1149825",
+    "name": "Lifebuoy Body Wash Cool Fresh, Lemon Fresh, Total 10, Mild Care 400 ml",
+    "price": 16900,
+    "pricePerUnit": 4225,
+    "retailer": "Alfamart",
+    "link": "https://www.hemat.id/harga/lifebuoy.body-wash.00022067-cool-fresh-400-ml/#1153816",
     "category": "sabun-mandi-cair",
-    "scrapedAt": "2026-12-16T16:53:32.521Z"
+    "scrapedAt": "2026-12-16T23:52:39.553Z"
   },
   {
     "name": "Biore Body Foam Bright 750 ml",
@@ -555,7 +528,7 @@
     "retailer": "Hypermart",
     "link": "https://www.hemat.id/harga/biore.body-foam-bright.00079870-white-scrub-750-ml/#1151876",
     "category": "sabun-mandi-cair",
-    "scrapedAt": "2026-12-16T16:53:32.521Z"
+    "scrapedAt": "2026-12-16T23:52:39.553Z"
   },
   {
     "name": "Sunco Minyak Goreng 2000 ml",
@@ -564,7 +537,7 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/harga/sunco.minyak-goreng.00036022-2000-ml/#1152664",
     "category": "sabun-mandi-cair",
-    "scrapedAt": "2026-12-16T16:53:32.521Z"
+    "scrapedAt": "2026-12-16T23:52:39.553Z"
   },
   {
     "name": "Sunco Minyak Goreng 2000 ml",
@@ -573,7 +546,7 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/harga/sunco.minyak-goreng.00036022-2000-ml/#1152664",
     "category": "sabun-mandi-cair",
-    "scrapedAt": "2026-12-16T16:53:32.521Z"
+    "scrapedAt": "2026-12-16T23:52:39.553Z"
   },
   {
     "name": "Lovemy Gel Body Wash Lavender, Peach, Strawberry 900 ml  x 4 pouch",
@@ -582,7 +555,7 @@
     "retailer": "Watsons",
     "link": "https://www.hemat.id/katalog/lovemy.sabun-mandi-cair/#1144490",
     "category": "sabun-mandi-cair",
-    "scrapedAt": "2026-12-16T16:53:32.521Z"
+    "scrapedAt": "2026-12-16T23:52:39.553Z"
   },
   {
     "name": "Giv Body Wash Passion Flowers & Sweet Berry 825 ml",
@@ -591,7 +564,7 @@
     "retailer": "Yogya",
     "link": "https://www.hemat.id/harga/giv.body-wash.00015741-passion-flowers-and-sweet-berry-825-ml/#1150103",
     "category": "sabun-mandi-cair",
-    "scrapedAt": "2026-12-16T16:53:32.521Z"
+    "scrapedAt": "2026-12-16T23:52:39.553Z"
   },
   {
     "name": "Nuvo Body Wash Total Protect, Mild Protect, Fresh Protect 800 ml",
@@ -600,7 +573,7 @@
     "retailer": "Yogya",
     "link": "https://www.hemat.id/harga/nuvo.body-wash.00027744-total-protect-800-ml/#1150102",
     "category": "sabun-mandi-cair",
-    "scrapedAt": "2026-12-16T16:53:32.521Z"
+    "scrapedAt": "2026-12-16T23:52:39.553Z"
   },
   {
     "name": "Guardian Shower Cream All Variants 1000 ml  x 3 botol",
@@ -609,7 +582,7 @@
     "retailer": "Guardian",
     "link": "https://www.hemat.id/katalog/guardian.sabun-mandi-cair/#1142408",
     "category": "sabun-mandi-cair",
-    "scrapedAt": "2026-12-16T16:53:32.521Z"
+    "scrapedAt": "2026-12-16T23:52:39.553Z"
   },
   {
     "name": "Medicare Moisturizing Antibacterial Bodywash Gentle Care, Deep Clean 400 ml",
@@ -618,7 +591,7 @@
     "retailer": "Hypermart",
     "link": "https://www.hemat.id/katalog/medicare.sabun-mandi-cair/#1149370",
     "category": "sabun-mandi-cair",
-    "scrapedAt": "2026-12-16T16:53:32.521Z"
+    "scrapedAt": "2026-12-16T23:52:39.553Z"
   },
   {
     "name": "Watsons Scented Cream Bath Cantaloupe, Rose, Green Tea 800 ml",
@@ -627,7 +600,7 @@
     "retailer": "Watsons",
     "link": "https://www.hemat.id/katalog/watsons.sabun-mandi-cair/#1142475",
     "category": "sabun-mandi-cair",
-    "scrapedAt": "2026-12-16T16:53:32.521Z"
+    "scrapedAt": "2026-12-16T23:52:39.553Z"
   },
   {
     "name": "Emeron Shampoo Nutritive BT21 Anti Ketombe, Anti Hair Fall 340 ml",
@@ -636,7 +609,7 @@
     "retailer": "Hypermart",
     "link": "https://www.hemat.id/katalog/emeron.shampoo/#1149381",
     "category": "shampoo",
-    "scrapedAt": "2026-12-16T16:53:37.114Z"
+    "scrapedAt": "2026-12-16T23:52:45.358Z"
   },
   {
     "name": "Serasoft Shampoo Hairfall Treatment 340 ml",
@@ -645,16 +618,7 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/harga/serasoft.shampoo.00066705-hairfall-treatment-340-ml/#1151046",
     "category": "shampoo",
-    "scrapedAt": "2026-12-16T16:53:37.114Z"
-  },
-  {
-    "name": "Sunsilk Shampoo Soft & Smooth, Glossy Black, Silky Smooth, Black Shine, Anti Dandruff & Silky, Anti Ketombe Activ-Infusion, Hello Lembut & Fleksibel, Bye Bye Rambut Rontok 160 ml",
-    "price": 19900,
-    "pricePerUnit": 13681,
-    "retailer": "Indomaret",
-    "link": "https://www.hemat.id/harga/sunsilk.shampoo.00036203-soft-and-smooth-160-ml/#1150632",
-    "category": "shampoo",
-    "scrapedAt": "2026-12-16T16:53:37.114Z"
+    "scrapedAt": "2026-12-16T23:52:45.358Z"
   },
   {
     "name": "Rejoice Shampoo Frizz Repair, Jeju, Anti-Hairfall, Rich Soft Smooth, Moisture Smooth, Shiny Black, Perfume Fresh, Perfume Smooth, Perfect Cool, Perfect Perfume, Anti Dandruff, Korean Lavender Bloom Rich Soft Smooth, Anti Ketombe 3 In 1 340 ml",
@@ -663,7 +627,7 @@
     "retailer": "Alfamidi",
     "link": "https://www.hemat.id/harga/rejoice.shampoo.00031491-frizz-repair-340-ml/#1153979",
     "category": "shampoo",
-    "scrapedAt": "2026-12-16T16:53:37.114Z"
+    "scrapedAt": "2026-12-16T23:52:45.358Z"
   },
   {
     "name": "Makarizo Shampoo Aloe & Melon 170 ml",
@@ -672,7 +636,16 @@
     "retailer": "Guardian",
     "link": "https://www.hemat.id/harga/makarizo.shampoo.00066457-aloe-and-melon-170-ml/#1142810",
     "category": "shampoo",
-    "scrapedAt": "2026-12-16T16:53:37.114Z"
+    "scrapedAt": "2026-12-16T23:52:45.358Z"
+  },
+  {
+    "name": "Sunsilk Shampoo Soft & Smooth, Glossy Black, Silky Smooth, Black Shine, Anti Dandruff & Silky, Anti Ketombe Activ-Infusion, Hello Lembut & Fleksibel, Bye Bye Rambut Rontok 160 ml",
+    "price": 24900,
+    "pricePerUnit": 17119,
+    "retailer": "Yogya",
+    "link": "https://www.hemat.id/harga/sunsilk.shampoo.00036203-soft-and-smooth-160-ml/#1150109",
+    "category": "shampoo",
+    "scrapedAt": "2026-12-16T23:52:45.358Z"
   },
   {
     "name": "Head & Shoulders Shampoo Cool Menthol, Lemon Fresh 300 ml",
@@ -681,7 +654,7 @@
     "retailer": "Hypermart",
     "link": "https://www.hemat.id/harga/head-shoulders.shampoo.00016958-cool-menthol-300-ml/#1151879",
     "category": "shampoo",
-    "scrapedAt": "2026-12-16T16:53:37.114Z"
+    "scrapedAt": "2026-12-16T23:52:45.358Z"
   },
   {
     "name": "Tresemme Shampoo Scalp Care, Keratin Smooth, Deep Cleanse & Protect, Hair Fall Control, Total Salon Repair 170 ml",
@@ -690,7 +663,7 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/harga/tresemme.shampoo.00037635-scalp-care-170-ml/#1151047",
     "category": "shampoo",
-    "scrapedAt": "2026-12-16T16:53:37.114Z"
+    "scrapedAt": "2026-12-16T23:52:45.358Z"
   },
   {
     "name": "Pantene Shampoo Hair Fall Control, Anti Dandruff 290 ml",
@@ -699,7 +672,7 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/harga/pantene.shampoo.00065540-hair-fall-control-290-ml/#1151045",
     "category": "shampoo",
-    "scrapedAt": "2026-12-16T16:53:37.114Z"
+    "scrapedAt": "2026-12-16T23:52:45.358Z"
   },
   {
     "name": "Loreal Shampoo Fall Resist 3X, Fall Resist 3x, Total Repair 5 280 ml",
@@ -708,7 +681,7 @@
     "retailer": "Watsons",
     "link": "https://www.hemat.id/harga/loreal.shampoo.00022698-fall-resist-3-x-280-ml/#1142334",
     "category": "shampoo",
-    "scrapedAt": "2026-12-16T16:53:37.114Z"
+    "scrapedAt": "2026-12-16T23:52:45.358Z"
   },
   {
     "name": "Selsun Shampoo Blue 120 ml",
@@ -717,7 +690,7 @@
     "retailer": "Guardian",
     "link": "https://www.hemat.id/harga/selsun.shampoo.00068883-blue-120-ml/#1142813",
     "category": "shampoo",
-    "scrapedAt": "2026-12-16T16:53:37.114Z"
+    "scrapedAt": "2026-12-16T23:52:45.358Z"
   },
   {
     "name": "Pepsodent Ultra White 5 Shades Whiter & Renew Enamel Barrier 90 gr",
@@ -726,7 +699,7 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/katalog/pepsodent.pasta-gigi/#1153598",
     "category": "pasta-gigi",
-    "scrapedAt": "2026-12-16T16:53:44.681Z"
+    "scrapedAt": "2026-12-16T23:52:50.542Z"
   },
   {
     "name": "Formula Pasta Gigi Strong Protection 160 gr X 2 pcs",
@@ -735,7 +708,7 @@
     "retailer": "Yogya",
     "link": "https://www.hemat.id/harga/formula.pasta-gigi.00014339-strong-protection-160-gr-2-pcs/#1150114",
     "category": "pasta-gigi",
-    "scrapedAt": "2026-12-16T16:53:44.681Z"
+    "scrapedAt": "2026-12-16T23:52:50.542Z"
   },
   {
     "name": "Ciptadent Pasta Gigi Maxi 12 Plus Cool Mint, Fresh Mint 190 gr",
@@ -744,7 +717,7 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/harga/ciptadent.pasta-gigi-maxi-12-plus.00086590-cool-mint-190-gr/#1151057",
     "category": "pasta-gigi",
-    "scrapedAt": "2026-12-16T16:53:44.681Z"
+    "scrapedAt": "2026-12-16T23:52:50.542Z"
   },
   {
     "name": "Close Up Pasta Gigi Fresh Multivitamin 160 gr",
@@ -753,16 +726,7 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/harga/close-up.pasta-gigi.00010374-fresh-multivitamin-160-gr/#1150986",
     "category": "pasta-gigi",
-    "scrapedAt": "2026-12-16T16:53:44.681Z"
-  },
-  {
-    "name": "Darlie Toothpaste Double Action Mint 225 gr",
-    "price": 29900,
-    "pricePerUnit": 5316,
-    "retailer": "LotteMart",
-    "link": "https://www.hemat.id/harga/darlie.toothpaste.00011518-double-action-mint-225-gr/#1149823",
-    "category": "pasta-gigi",
-    "scrapedAt": "2026-12-16T16:53:44.681Z"
+    "scrapedAt": "2026-12-16T23:52:50.542Z"
   },
   {
     "name": "Enzim Pasta Gigi Classic Mild, Fresh Mint 63 gr",
@@ -771,7 +735,7 @@
     "retailer": "Superindo",
     "link": "https://www.hemat.id/harga/enzim.pasta-gigi.00013273-classic-mild-63-gr/#1152970",
     "category": "pasta-gigi",
-    "scrapedAt": "2026-12-16T16:53:44.681Z"
+    "scrapedAt": "2026-12-16T23:52:50.542Z"
   },
   {
     "name": "Sensodyne Pasta Gigi Fresh Mint 60 gr",
@@ -780,7 +744,7 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/harga/sensodyne.pasta-gigi.00034044-fresh-mint-60-gr/#1154231",
     "category": "pasta-gigi",
-    "scrapedAt": "2026-12-16T16:53:44.681Z"
+    "scrapedAt": "2026-12-16T23:52:50.542Z"
   },
   {
     "name": "Colgate Toothpaste Optic White Purple 100 gr",
@@ -789,7 +753,7 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/harga/colgate.toothpaste-optic-white.00067412-purple-100-gr/#1154234",
     "category": "pasta-gigi",
-    "scrapedAt": "2026-12-16T16:53:44.681Z"
+    "scrapedAt": "2026-12-16T23:52:50.542Z"
   },
   {
     "name": "Rinso SuperPro Deterjen Laundry Professional Professional, Goseong Hani Lavender, Jinhae Cherry Blossom, Sereh Jeruk 4500 ml",
@@ -798,7 +762,7 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/katalog/rinso.deterjen-cair/#1153600",
     "category": "deterjen-cair",
-    "scrapedAt": "2026-12-16T16:53:48.394Z"
+    "scrapedAt": "2026-12-16T23:52:56.091Z"
   },
   {
     "name": "So Klin Liquid Detergent Eau De Parfum Maison de Fleur, Bleu Petale 700 ml",
@@ -807,7 +771,7 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/katalog/so-klin.deterjen-cair/#1151127",
     "category": "deterjen-cair",
-    "scrapedAt": "2026-12-16T16:53:48.394Z"
+    "scrapedAt": "2026-12-16T23:52:56.091Z"
   },
   {
     "name": "365 Detergent Cair Flower Fresh 1400 ml",
@@ -816,7 +780,7 @@
     "retailer": "Superindo",
     "link": "https://www.hemat.id/harga/365.detergent-cair.00003809-flower-fresh-1400-ml/#1152950",
     "category": "deterjen-cair",
-    "scrapedAt": "2026-12-16T16:53:48.394Z"
+    "scrapedAt": "2026-12-16T23:52:56.091Z"
   },
   {
     "name": "Sosoft Deterjen Cair 1500 ml",
@@ -825,7 +789,7 @@
     "retailer": "Yogya",
     "link": "https://www.hemat.id/harga/sosoft.deterjen-cair.00090722-rose-and-waterlily-1500-ml/#1150075",
     "category": "deterjen-cair",
-    "scrapedAt": "2026-12-16T16:53:48.394Z"
+    "scrapedAt": "2026-12-16T23:52:56.091Z"
   },
   {
     "name": "Sayang Liquid Detergent 700 ml  x 2 botol",
@@ -834,7 +798,7 @@
     "retailer": "Hypermart",
     "link": "https://www.hemat.id/harga/sayang.liquid-detergent.00093180-lavender-700-ml/#1152148",
     "category": "deterjen-cair",
-    "scrapedAt": "2026-12-16T16:53:48.394Z"
+    "scrapedAt": "2026-12-16T23:52:56.091Z"
   },
   {
     "name": "Attack Jaz1 DeterGel Semerbak Cinta, Plus Softener, Purple Blossom, Sparkling Blooming, Hygiene Plus Protection, Romantic Flowers, Sweet Glamour 1200 gr",
@@ -843,16 +807,16 @@
     "retailer": "Hypermart",
     "link": "https://www.hemat.id/harga/attack.jaz1-detergel.00086860-semerbak-cinta-1200-gr/#1149378",
     "category": "deterjen-cair",
-    "scrapedAt": "2026-12-16T16:53:48.394Z"
+    "scrapedAt": "2026-12-16T23:52:56.091Z"
   },
   {
-    "name": "Gentle Gen Deterjen All Variants 700 ml",
-    "price": 13900,
-    "pricePerUnit": 10425,
-    "retailer": "LotteMart",
-    "link": "https://www.hemat.id/harga/gentle-gen.deterjen.00087176-anti-keringat-700-ml/#1149814",
+    "name": "Gentle Gen Deterjen 700 ml",
+    "price": 14500,
+    "pricePerUnit": 10875,
+    "retailer": "Yogya",
+    "link": "https://www.hemat.id/harga/gentle-gen.deterjen.00087176-anti-keringat-700-ml/#1150070",
     "category": "deterjen-cair",
-    "scrapedAt": "2026-12-16T16:53:48.394Z"
+    "scrapedAt": "2026-12-16T23:52:56.091Z"
   },
   {
     "name": "Mamy Poko Pants Xtra Kering S56 56 pcs",
@@ -861,7 +825,7 @@
     "retailer": "Alfamidi",
     "link": "https://www.hemat.id/harga/mamy-poko.pants-xtra-kering.00070003-s-56-56-pcs/#1153074",
     "category": "popok-celana",
-    "scrapedAt": "2026-12-16T16:53:54.878Z"
+    "scrapedAt": "2026-12-16T23:53:00.262Z"
   },
   {
     "name": "Sweety Bronze Pants S36, M34+2, L36, XXL36, Smal 36 pcs",
@@ -870,7 +834,7 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/harga/sweety.bronze-pants.00036559-s-36-36-pcs/#1154022",
     "category": "popok-celana",
-    "scrapedAt": "2026-12-16T16:53:54.878Z"
+    "scrapedAt": "2026-12-16T23:53:00.262Z"
   },
   {
     "name": "Merries Pants Good Skin S40 40 pcs",
@@ -879,7 +843,7 @@
     "retailer": "Hypermart",
     "link": "https://www.hemat.id/harga/merries.pants-good-skin.00024521-s-40-40-pcs/#1151878",
     "category": "popok-celana",
-    "scrapedAt": "2026-12-16T16:53:54.878Z"
+    "scrapedAt": "2026-12-16T23:53:00.262Z"
   },
   {
     "name": "Fitti Pants S40 40 pcs",
@@ -888,7 +852,7 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/harga/fitti.pants.00083318-s-40-40-pcs/#1154011",
     "category": "popok-celana",
-    "scrapedAt": "2026-12-16T16:53:54.878Z"
+    "scrapedAt": "2026-12-16T23:53:00.262Z"
   },
   {
     "name": "Baby Happy Baby Diapers Pants Fun & Comfort M32 32 pcs",
@@ -897,7 +861,7 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/katalog/baby-happy.popok-celana/#1154004",
     "category": "popok-celana",
-    "scrapedAt": "2026-12-16T16:53:54.878Z"
+    "scrapedAt": "2026-12-16T23:53:00.262Z"
   },
   {
     "name": "Happy Nappy Smart Pantz Diaper M32 32 pcs",
@@ -906,7 +870,7 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/harga/happy-nappy.smart-pantz-diaper.00069732-m-32-32-pcs/#1151120",
     "category": "popok-celana",
-    "scrapedAt": "2026-12-16T16:53:54.878Z"
+    "scrapedAt": "2026-12-16T23:53:00.262Z"
   },
   {
     "name": "Babies Joy Comfy Fit Baby Diapers Pants L28 28 pcs",
@@ -915,7 +879,7 @@
     "retailer": "Hypermart",
     "link": "https://www.hemat.id/katalog/babies-joy.popok-celana/#1152195",
     "category": "popok-celana",
-    "scrapedAt": "2026-12-16T16:53:54.878Z"
+    "scrapedAt": "2026-12-16T23:53:00.262Z"
   },
   {
     "name": "Makuku Dry & Care Celana M48 48 pcs",
@@ -924,7 +888,7 @@
     "retailer": "Yogya",
     "link": "https://www.hemat.id/katalog/makuku.popok-celana/#1150125",
     "category": "popok-celana",
-    "scrapedAt": "2026-12-16T16:53:54.878Z"
+    "scrapedAt": "2026-12-16T23:53:00.262Z"
   },
   {
     "name": "Pokana Mosafe Sap Diapers M26 26 pcs",
@@ -933,7 +897,7 @@
     "retailer": "Alfamart",
     "link": "https://www.hemat.id/katalog/pokana.popok-celana/#1154000",
     "category": "popok-celana",
-    "scrapedAt": "2026-12-16T16:53:54.878Z"
+    "scrapedAt": "2026-12-16T23:53:00.262Z"
   },
   {
     "name": "Ayam Broiler 1000 gr",
@@ -942,7 +906,7 @@
     "retailer": "Superindo",
     "link": "https://www.hemat.id/harga/ayam-broiler.00065749-1-kg/#1152976",
     "category": "daging-ayam",
-    "scrapedAt": "2026-12-16T16:53:58.760Z"
+    "scrapedAt": "2026-12-16T23:53:04.800Z"
   },
   {
     "name": "Choice L Daging Giling Sapi 500 gr",
@@ -951,7 +915,7 @@
     "retailer": "LotteMart",
     "link": "https://www.hemat.id/harga/choice-l.daging-giling-sapi.00068281-500-gr/#1151621",
     "category": "daging-sapi",
-    "scrapedAt": "2026-12-16T16:54:08.933Z"
+    "scrapedAt": "2026-12-16T23:53:10.950Z"
   },
   {
     "name": "Wilson Meier Smoked Beef 200 gr",
@@ -960,7 +924,7 @@
     "retailer": "Hypermart",
     "link": "https://www.hemat.id/katalog/wilson-meier.daging-sapi/#1151791",
     "category": "daging-sapi",
-    "scrapedAt": "2026-12-16T16:54:08.933Z"
+    "scrapedAt": "2026-12-16T23:53:10.950Z"
   },
   {
     "name": "Iga Sapi 100 gr",
@@ -969,16 +933,7 @@
     "retailer": "Yogya",
     "link": "https://www.hemat.id/harga/iga-sapi.00002726-100-gr/#1149692",
     "category": "daging-sapi",
-    "scrapedAt": "2026-12-16T16:54:08.933Z"
-  },
-  {
-    "name": "Villa Smoked Beef 225 gr",
-    "price": 46550,
-    "pricePerUnit": 207,
-    "retailer": "Superindo",
-    "link": "https://www.hemat.id/harga/villa.smoked-beef.00038711-225-gr/#1150319",
-    "category": "daging-sapi",
-    "scrapedAt": "2026-12-16T16:54:08.933Z"
+    "scrapedAt": "2026-12-16T23:53:10.950Z"
   },
   {
     "name": "Telur Ayam Negeri 10 pcs",
@@ -987,16 +942,7 @@
     "retailer": "Indomaret",
     "link": "https://www.hemat.id/harga/telur-ayam.00003010-negeri-10-pcs/#1150773",
     "category": "telur",
-    "scrapedAt": "2026-12-16T16:54:17.095Z"
-  },
-  {
-    "name": "Happy Egg Telur Omega 10 pcs",
-    "price": 19900,
-    "pricePerUnit": 1990,
-    "retailer": "Superindo",
-    "link": "https://www.hemat.id/katalog/happy-egg.telur/#1150448",
-    "category": "telur",
-    "scrapedAt": "2026-12-16T16:54:17.095Z"
+    "scrapedAt": "2026-12-16T23:53:14.738Z"
   },
   {
     "name": "Berkah Mandiri Mandiri Telur Omega 3 10 pcs",
@@ -1005,15 +951,15 @@
     "retailer": "Yogya",
     "link": "https://www.hemat.id/katalog/berkah-mandiri.telur/#1149685",
     "category": "telur",
-    "scrapedAt": "2026-12-16T16:54:17.095Z"
+    "scrapedAt": "2026-12-16T23:53:14.738Z"
   },
   {
     "name": "So Good Fresh Healthy Omega Egg 10 pcs",
-    "price": 31500,
-    "pricePerUnit": 3150,
-    "retailer": "LotteMart",
-    "link": "https://www.hemat.id/katalog/so-good.telur/#1153160",
+    "price": 32650,
+    "pricePerUnit": 3265,
+    "retailer": "Yogya",
+    "link": "https://www.hemat.id/katalog/so-good.telur/#1149686",
     "category": "telur",
-    "scrapedAt": "2026-12-16T16:54:17.095Z"
+    "scrapedAt": "2026-12-16T23:53:14.738Z"
   }
 ]
